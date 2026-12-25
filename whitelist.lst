@@ -139,6 +139,9 @@ x.ai
 billing.stripe.com
 agent-stores.s3.us-east-1.amazonaws.com
 agent-stores.s3.amazonaws.com
+anysphere-binaries.s3.us-east-1.amazonaws.com
+cursor.blob.core.windows.net
+storage.googleapis.com
 hermes-ai.net
 nousresearch.com
 portal.nousresearch.com
